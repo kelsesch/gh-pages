@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+    <title>Kelsey Schmid&#x27;s e-Portfolio</title>
+    <link href="https://kelsesch.github.io/gh-pages/feed.xml" rel="self" />
+    <link href="https://kelsesch.github.io/gh-pages" />
+    <updated>2026-12-14T14:13:26-05:00</updated>
+    <author>
+        <name>Kelsey Schmid</name>
+    </author>
+    <id>https://kelsesch.github.io/gh-pages</id>
+
+    <entry>
+        <title>Workshop Materials</title>
+        <author>
+            <name>Kelsey Schmid</name>
+        </author>
+        <link href="https://kelsesch.github.io/gh-pages/workshop-materials/"/>
+        <id>https://kelsesch.github.io/gh-pages/workshop-materials/</id>
+            <category term="appendix"/>
+
+        <updated>2026-12-14T14:13:26-05:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    Placeholder.
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p>Placeholder.</p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>Audiovisual Recording of my Teaching</title>
+        <author>
+            <name>Kelsey Schmid</name>
+        </author>
+        <link href="https://kelsesch.github.io/gh-pages/audiovisual-recording-of-my-teaching/"/>
+        <id>https://kelsesch.github.io/gh-pages/audiovisual-recording-of-my-teaching/</id>
+            <category term="appendix"/>
+
+        <updated>2026-12-14T14:12:50-05:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    Video clip.
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p>Video clip.</p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>Teaching Feedback Forms</title>
+        <author>
+            <name>Kelsey Schmid</name>
+        </author>
+        <link href="https://kelsesch.github.io/gh-pages/teaching-feedback-forms/"/>
+        <id>https://kelsesch.github.io/gh-pages/teaching-feedback-forms/</id>
+            <category term="appendix"/>
+
+        <updated>2026-12-14T14:12:19-05:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    Feedback received on your teaching.
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p>Feedback received on your teaching.</p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>Teaching Journal</title>
+        <author>
+            <name>Kelsey Schmid</name>
+        </author>
+        <link href="https://kelsesch.github.io/gh-pages/teaching-journal/"/>
+        <id>https://kelsesch.github.io/gh-pages/teaching-journal/</id>
+            <category term="appendix"/>
+
+        <updated>2026-12-14T14:11:53-05:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    Log recording and reflection on clinical teaching or other appropriate education activities during course time period. Teaching Log 1 Teaching Log 2 Teaching Log 3 Teaching Log 4 Teaching Log 5 Teaching Log 6
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p>Log recording and reflection on clinical teaching or other appropriate education activities during course time period.</p>
+<ul>
+<li><a href="https://kelsesch.github.io/gh-pages/INTAPT Teaching Log-1.pdf" target="_blank" rel="noopener noreferrer" download></a><a href="https://kelsesch.github.io/gh-pages/INTAPT Teaching Log-1.pdf"></a><a href="https://kelsesch.github.io/gh-pages/INTAPT Teaching Log-1.pdf" target="_blank" rel="noopener noreferrer">Teaching Log 1</a></li>
+<li>Teaching Log 2</li>
+<li>Teaching Log 3</li>
+<li>Teaching Log 4</li>
+<li>Teaching Log 5</li>
+<li>Teaching Log 6</li>
+</ul>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>Learning contract</title>
+        <author>
+            <name>Kelsey Schmid</name>
+        </author>
+        <link href="https://kelsesch.github.io/gh-pages/learning-contract-2/"/>
+        <id>https://kelsesch.github.io/gh-pages/learning-contract-2/</id>
+            <category term="appendix"/>
+
+        <updated>2026-12-14T14:09:32-05:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    Placeholder.
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p>Placeholder.</p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>Conclusion</title>
+        <author>
+            <name>Kelsey Schmid</name>
+        </author>
+        <link href="https://kelsesch.github.io/gh-pages/conclusion/"/>
+        <id>https://kelsesch.github.io/gh-pages/conclusion/</id>
+            <category term="reflection"/>
+
+        <updated>2026-12-14T14:05:36-05:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    Reflection on the course as a whole and the ePortfolio process.
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p>Reflection on the course as a whole and the ePortfolio process.</p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>Analysis of Workshop Results</title>
+        <author>
+            <name>Kelsey Schmid</name>
+        </author>
+        <link href="https://kelsesch.github.io/gh-pages/analysis-of-workshop-results/"/>
+        <id>https://kelsesch.github.io/gh-pages/analysis-of-workshop-results/</id>
+            <category term="reflection"/>
+
+        <updated>2026-12-14T14:05:22-05:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    Reflections on results from your tool or activity used to assess participant learning, "standard" evaluation form, and any other feedback received
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p>Reflections on results from your tool or activity used to assess participant learning, "standard" evaluation form, and any other feedback received</p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>Workshop Group Dynamics</title>
+        <author>
+            <name>Kelsey Schmid</name>
+        </author>
+        <link href="https://kelsesch.github.io/gh-pages/workshop-group-dynamics/"/>
+        <id>https://kelsesch.github.io/gh-pages/workshop-group-dynamics/</id>
+            <category term="reflection"/>
+
+        <updated>2026-12-14T14:04:51-05:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    Reflection on Workshop Group Dynamics and the process of completing a Group Charter.
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p>Reflection on Workshop Group Dynamics and the process of completing a Group Charter.</p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>Audiovisual Tape Exercise</title>
+        <author>
+            <name>Kelsey Schmid</name>
+        </author>
+        <link href="https://kelsesch.github.io/gh-pages/audiovisual-tape-exercise/"/>
+        <id>https://kelsesch.github.io/gh-pages/audiovisual-tape-exercise/</id>
+            <category term="reflection"/>
+
+        <updated>2026-12-14T14:04:23-05:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    Reflection on the experience and feedback requirements.
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p>Reflection on the experience and feedback requirements.</p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>Teaching Journal and Feedback</title>
+        <author>
+            <name>Kelsey Schmid</name>
+        </author>
+        <link href="https://kelsesch.github.io/gh-pages/teaching-journal-and-feedback/"/>
+        <id>https://kelsesch.github.io/gh-pages/teaching-journal-and-feedback/</id>
+            <category term="reflection"/>
+
+        <updated>2026-12-14T14:04:04-05:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    Process of keeping 6 logs and any feedback on your teaching.
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p>Process of keeping 6 logs and any feedback on your teaching.</p>
+            ]]>
+        </content>
+    </entry>
+</feed>
