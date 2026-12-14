@@ -88,8 +88,8 @@
             "id": "https://kelsesch.github.io/gh-pages/conclusion/",
             "url": "https://kelsesch.github.io/gh-pages/conclusion/",
             "title": "Conclusion",
-            "summary": "Reflection on the course as a whole and the ePortfolio process.",
-            "content_html": "<p>Reflection on the course as a whole and the ePortfolio process.</p>",
+            "summary": "Reflection on the course as a whole and the ePortfolio process. ",
+            "content_html": "<p>Reflection on the course as a whole and the ePortfolio process. </p>",
             "author": {
                 "name": "Kelsey Schmid"
             },
@@ -97,14 +97,14 @@
                    "reflection"
             ],
             "date_published": "2026-12-14T14:05:36-05:00",
-            "date_modified": "2026-12-14T14:07:35-05:00"
+            "date_modified": "2026-12-14T14:33:18-05:00"
         },
         {
             "id": "https://kelsesch.github.io/gh-pages/analysis-of-workshop-results/",
             "url": "https://kelsesch.github.io/gh-pages/analysis-of-workshop-results/",
             "title": "Analysis of Workshop Results",
-            "summary": "Reflections on results from your tool or activity used to assess participant learning, \"standard\" evaluation form, and any other feedback received",
-            "content_html": "<p>Reflections on results from your tool or activity used to assess participant learning, \"standard\" evaluation form, and any other feedback received</p>",
+            "summary": "Reflections on results from your tool or activity used to assess participant learning, \"standard\" evaluation form, and any other feedback received.",
+            "content_html": "<p>Reflections on results from your tool or activity used to assess participant learning, \"standard\" evaluation form, and any other feedback received.</p>",
             "author": {
                 "name": "Kelsey Schmid"
             },
@@ -112,14 +112,14 @@
                    "reflection"
             ],
             "date_published": "2026-12-14T14:05:22-05:00",
-            "date_modified": "2026-12-14T14:07:29-05:00"
+            "date_modified": "2026-12-14T14:33:24-05:00"
         },
         {
             "id": "https://kelsesch.github.io/gh-pages/workshop-group-dynamics/",
             "url": "https://kelsesch.github.io/gh-pages/workshop-group-dynamics/",
             "title": "Workshop Group Dynamics",
-            "summary": "Reflection on Workshop Group Dynamics and the process of completing a Group Charter.",
-            "content_html": "<p>Reflection on Workshop Group Dynamics and the process of completing a Group Charter.</p>",
+            "summary": "Reflection on Workshop Group Dynamics and the process of completing a Group Charter. ",
+            "content_html": "<p>Reflection on Workshop Group Dynamics and the process of completing a Group Charter. </p>",
             "author": {
                 "name": "Kelsey Schmid"
             },
@@ -127,14 +127,14 @@
                    "reflection"
             ],
             "date_published": "2026-12-14T14:04:51-05:00",
-            "date_modified": "2026-12-14T14:07:20-05:00"
+            "date_modified": "2026-12-14T14:33:28-05:00"
         },
         {
             "id": "https://kelsesch.github.io/gh-pages/audiovisual-tape-exercise/",
             "url": "https://kelsesch.github.io/gh-pages/audiovisual-tape-exercise/",
             "title": "Audiovisual Tape Exercise",
-            "summary": "Reflection on the experience and feedback requirements.",
-            "content_html": "<p>Reflection on the experience and feedback requirements.</p>",
+            "summary": "Reflection on the experience and feedback requirements. ",
+            "content_html": "<p>Reflection on the experience and feedback requirements. </p>",
             "author": {
                 "name": "Kelsey Schmid"
             },
@@ -142,14 +142,14 @@
                    "reflection"
             ],
             "date_published": "2026-12-14T14:04:23-05:00",
-            "date_modified": "2026-12-14T14:07:14-05:00"
+            "date_modified": "2026-12-14T14:33:33-05:00"
         },
         {
             "id": "https://kelsesch.github.io/gh-pages/teaching-journal-and-feedback/",
             "url": "https://kelsesch.github.io/gh-pages/teaching-journal-and-feedback/",
             "title": "Teaching Journal and Feedback",
-            "summary": "Process of keeping 6 logs and any feedback on your teaching.",
-            "content_html": "<p>Process of keeping 6 logs and any feedback on your teaching.</p>",
+            "summary": "Process of keeping 6 logs and any feedback on your teaching. ",
+            "content_html": "<p>Process of keeping 6 logs and any feedback on your teaching. </p>",
             "author": {
                 "name": "Kelsey Schmid"
             },
@@ -157,7 +157,7 @@
                    "reflection"
             ],
             "date_published": "2026-12-14T14:04:04-05:00",
-            "date_modified": "2026-12-14T14:07:08-05:00"
+            "date_modified": "2026-12-14T14:33:38-05:00"
         }
     ]
 }
